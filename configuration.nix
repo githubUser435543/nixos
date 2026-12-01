@@ -160,6 +160,7 @@ in
   ];
 
   environment.sessionVariables._JAVA_AWT_WM_NONREPARENTING = "1";
+  environment.variables.NIX_LDFLAGS = "-L${pkgs.glibc.static}/lib";
 
   xdg.mime = {
     enable = true;
