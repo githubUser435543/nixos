@@ -33,7 +33,14 @@ in
     enable = lib.mkDefault true;
     plugins = [ pkgs.networkmanager-openconnect pkgs.networkmanager-openvpn ];
   };
-  networking.firewall.enable = lib.mkDefault true;
+  networking.firewall = {
+    enable = true;
+    extraCommands = ''
+      iptables -A nixos-fw -p tcp -s 10.0.0.0/8 --dport 6767 -j nixos-fw-accept
+      iptables -A nixos-fw -p tcp -s 172.16.0.0/12 --dport 6767 -j nixos-fw-accept
+      iptables -A nixos-fw -p tcp -s 192.168.0.0/16 --dport 6767 -j nixos-fw-accept
+    '';
+  };
 
   hardware.bluetooth.enable = lib.mkDefault true;
   hardware.graphics.extraPackages = [
