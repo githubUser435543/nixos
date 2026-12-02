@@ -26,6 +26,18 @@ let
       url = "https://clients2.googleusercontent.com/crx/blobs/ARGaeZJHvbuMnV5Tdhfis6hgmKl4rkjNL3Zj1QvL7s6D6WxD0FSi9gXd6M2iBsFzzISI9y_YFedsgzpr-X6r4JEpuTI9f4SmBUKjNle5mJvoxA0IPc3pf2C6hO4UqksPACknAMZSmuX5FiKPhkwkrRiG45N2-_zY100xXw/NNGCECKBAPEBFIMNLNIIIAHKANDCLBLB_2026_11_0_0.crx";
       hash = "sha256-W7/EQcarOCqGd7EzrqP8P/K67XzP5usbFhcbQpiTc/I=";
     }
+    { # ChatGPT (OpenAI)
+      id = "hehggadaopoacecdllhhajmbjkdcmajg";
+      version = "1.26.1120.11331";
+      url = "https://clients2.googleusercontent.com/crx/blobs/ARGaeZIs7DwvbjOu8iqftP_GkRehiZ0PvxBAMG2t63GjHdEZ42VzmYsTSaQs2LqA6hQG5zTtkz_TSOPZr2Jfrt-Yyj16iq4cCr5P9N6v0_25GZag5uvxlbUCzq5Lnk9AsRfXAMZSmuX6Yn7usFsQCYhIU5U-Sd5iHj5T3A/HEHGGADAOPOACECDLLHHAJMBJKDCMAJG_1_26_1120_11331.crx";
+      hash = "sha256-H9F9Fz+3Mw+ViMGMBEi9jdTTPQBmPIdt9CGgNH4TSI8=";
+    }
+    { # Toggle JavaScript
+      id = "cidlcjdalomndpeagkjpnefhljffbnlo";
+      version = "2.0";
+      url = "https://clients2.googleusercontent.com/crx/blobs/ARGaeZIUYOpcMw5vJo8LZafsGgyGQvVe4EJibQ9MbAj2Fqio6RXS7vwYdLKSH8TzPAbAlE0SbTWBD0u2-va4BKdn6zeAVC3oimK236eZ0wLun3E66meaAMZSmuWRIX-hv9RTIW6pZ5MOhefqaZ8uwA/CIDLCJDALOMNDPEAGKJPNEFHLJFFBNLO_2_0_0_0.crx";
+      hash = "sha256-qWD+fn0roNIqnwk87/vRgfImLHWa0BWaPq0kM8qHbrA=";
+    }
     { # Chromium Web Store
       id = "ocaahdebbfolfmndjeplogmgcagdmblk";
       version = "1.5.5.4";
