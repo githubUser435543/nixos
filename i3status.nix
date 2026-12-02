@@ -59,7 +59,7 @@
     }
 
     tztime local {
-        format = "%a %b %d | %I:%M %p"
+        format = "%a %b %d %I:%M %p"
     }
   '';
 }
