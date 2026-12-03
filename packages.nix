@@ -17,6 +17,7 @@
     codex
     crosspipe
     debugedit
+    dig
     discord
     dmidecode
     docker-compose
