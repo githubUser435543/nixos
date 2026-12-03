@@ -87,6 +87,17 @@ in
     input type:touchpad tap enabled
   '';
 
+  security.pam.services.swaylock = {};
+
+  environment.etc."sway/config.d/60-lock.conf".text = ''
+    # Replace Sway's default Alt+Shift+L move-right binding.
+    bindsym --no-warn $mod+Shift+l exec ${pkgs.swaylock}/bin/swaylock -f -c 282828
+
+    exec ${pkgs.swayidle}/bin/swayidle -w \
+      timeout 300 '${pkgs.swaylock}/bin/swaylock -f -c 282828' \
+      before-sleep '${pkgs.swaylock}/bin/swaylock -f -c 282828'
+  '';
+
   programs.chromium = {
     enable = true;
     extraOpts.BookmarkBarEnabled = true;
