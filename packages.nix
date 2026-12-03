@@ -3,6 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     _7zz
+    ansible
     audit
     autoconf
     automake
