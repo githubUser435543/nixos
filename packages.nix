@@ -70,6 +70,7 @@
     metasploit
     minisign
     mpop
+    nasm
     neovim
     netbird
     netcat-openbsd
