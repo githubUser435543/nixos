@@ -123,6 +123,7 @@
     })
     unzip
     upx
+    usbutils
     valgrind
     vim
     wget
