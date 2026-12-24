@@ -102,6 +102,7 @@
     ripgrep
     rlwrap
     rnote
+    ruby_3_4 # Includes Bundler for building blog2.
     sl
     slurp
     sqlmap
