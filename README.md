@@ -99,5 +99,6 @@ The rebuild uses the current checkout, including any other local changes.
   which has no package in the pinned Nixpkgs and needs NixOS-specific
   filesystem and baseline configuration.
 
-Use `sudo docker` for Docker. To let your regular user capture live traffic in
-Wireshark, add `"wireshark"` to that user's `extraGroups`.
+The `ethan` account can run Docker commands through the `docker` group. To let
+your regular user capture live traffic in Wireshark, add `"wireshark"` to that
+user's `extraGroups`.

@@ -20,7 +20,7 @@
 
           users.users.ethan = {
             isNormalUser = true;
-            extraGroups = [ "wheel" "networkmanager" ];
+            extraGroups = [ "wheel" "networkmanager" "docker" ];
           };
 
           # Preserve the installed stateVersion when it is set.
