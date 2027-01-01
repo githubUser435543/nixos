@@ -98,6 +98,7 @@
     qbe
     ranger
     rclone
+    redis
     remmina
     ripgrep
     rlwrap
